@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# PyInstaller output
+build/
+dist/
+*.exe
+
+# Local database credentials and secrets
+.env
+.env.*
+!.env.example
+db_config.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated output and logs
+*.log
+*.tmp
+test_suite_labels.pdf
+
+# Windows
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,22 @@
+# Core GUI Framework
+customtkinter>=5.2.0
+
+# Database Connectivity
+pyodbc>=4.0.35
+
+# Barcode & Imaging
+python-barcode>=0.15.1
+pillow>=10.0.0
+
+# PDF Generation & Thermal Label Spooling
+reportlab>=4.0.0
+
+# Excel Data Processing
+openpyxl>=3.1.0
+pandas>=2.0.0
+
+# Environment Configuration & Security
+python-dotenv>=1.0.0
+
+# Windows Spooler & GDI Printing (Windows only)
+pywin32>=306
